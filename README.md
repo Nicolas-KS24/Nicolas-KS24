@@ -101,6 +101,6 @@ Eu programo antes de tudo porque gosto do processo em si — de testar ideias, d
 
 ## 📫 Contato
 
-- 📧 [nick24ks@gmail.com](mailto:nick24ks@gmail.com)  
+- 📧 [nicolas24ks@gmail.com](mailto:nicolas24ks@gmail.com)  
 - 🔗 [linkedin.com/in/nicolas-k-silva](https://www.linkedin.com/in/nicolas-k-silva)  
 - 🖥️ GitHub Acadêmico: [@nickdsm24](https://github.com/nickdsm24)
